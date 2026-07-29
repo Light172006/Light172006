@@ -1,6 +1,43 @@
-# 💫 About Me:
-🔭 I'm currently working on<br><br>Nova — an agentic AI companion with persistent memory & proactive check-ins<br><br>🤝 I'm looking to collaborate on<br><br>Memory architectures for long-horizon conversational agents<br><br>🆘 I'm looking for help with<br><br>Fine-tuning & optimizing LLMs on consumer-grade GPUs<br><br>🌱 I'm currently learning<br><br>Advanced graph algorithms & research methodology (writing a paper for ICMC 2027)<br><br>⚡ Fun fact<br><br>Building a startup and writing a research paper in my first year of college
+<div align="center">
 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hi%2C+I+am+Debjit+%F0%9F%91%8B;Building+Nova+%F0%9F%A7%A0;Persistent+Memory+for+AI+Agents;2nd+Year+BTech+CSE+(AI%2FML)" alt="Typing SVG" />
+</a>
+
+</div>
+
+### 🟣 About Me
+
+<table width="100%">
+<tr>
+<td width="55%" valign="top">
+
+```yaml
+name: Debjit
+role: Founder & Sole Engineer
+degree: BTech CSE (AI/ML), 2nd Year
+building: Nova — an agentic AI companion
+                  with persistent memory
+focus: Memory architecture for long-horizon
+                  conversational agents
+grind: ~60 hrs/week 🔥
+```
+
+</td>
+<td width="45%" valign="top">
+
+<table>
+<tr><td>🔭</td><td><b>Currently working on</b><br/>Nova — an agentic AI companion with persistent memory & proactive check-ins</td></tr>
+<tr><td>🤝</td><td><b>Looking to collaborate on</b><br/>Memory architectures for long-horizon conversational agents</td></tr>
+<tr><td>🆘</td><td><b>Looking for help with</b><br/>Fine-tuning & optimizing LLMs on consumer-grade GPUs</td></tr>
+<tr><td>🌱</td><td><b>Currently learning</b><br/>Advanced graph algorithms · Research methodology (ICMC 2027)</td></tr>
+<tr><td>💬</td><td><b>Ask me about</b><br/>Building LLMs from scratch · QLoRA fine-tuning · Agentic AI</td></tr>
+<tr><td>⚡</td><td><b>Fun fact</b><br/>Running a startup and a research paper simultaneously — in year two</td></tr>
+</table>
+
+</td>
+</tr>
+</table>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/blue172006) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/debjit-jashu-798b51304) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@DebjitJ31031) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jashudebjit@gmail.com) 
