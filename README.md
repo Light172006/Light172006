@@ -53,6 +53,10 @@ grind: ~60 hrs/week 🔥
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Light172006&icon=0&color=0)](https://visitcount.itsvg.in)
+<div align="left">
+
+<img src="https://komarev.com/ghpvc/?username=Light172006&label=Profile+Views&color=9d4edd&style=for-the-badge" alt="Profile Views"/>
+
+</div>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
